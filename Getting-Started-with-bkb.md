@@ -16,7 +16,7 @@ We need a small HTML file:
   <meta charset="UTF-8">
   <title>Bkb App</title>
   <link rel="stylesheet" href="smallteam.css">
-  <script src="bundle.js" defer></script>
+  <script src="main.js" defer></script>
 </head>
 <body>
   <div class="js-app"></div>
