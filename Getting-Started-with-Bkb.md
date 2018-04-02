@@ -36,7 +36,7 @@ export default class HelloWorld {
 }
 ```
 
-A component is a POJO. You are free to make the members you want. The only special thing is, it has to be instanciated by the Bkb API. And Bkb passes a `dash` object as the first constructor parameter. The dash will be the only link between Bkb and the framework.
+A component is a POJO. You are free to make the members you want. The only special thing is, it has to be instanciated by the Bkb API. And Bkb passes a `dash` object as the constructor's first parameter. The dash will be the only link between Bkb and the framework.
 
 For this very simple component, we don't use the dash. The constructor just creates a static paragraph and exposes it as an `el` member.
 
@@ -52,7 +52,9 @@ Notice also the `require("./HelloWorld.scss")` at the first line. We use the Web
 
 # Create the application
 
-With Bkb, an _application_ is a special component. It is the root component in the tree of Bkb components. Because it is a component, create a new directory `src/FirstApp/`, and put the following file:
+With Bkb, an _application_ is a special component: it is the root component in the tree of Bkb components. Because it is a component, you can create a new directory `src/FirstApp/`.
+
+Put the following file:
 
 ```ts
 // src/FirstApp/index.ts
@@ -77,9 +79,9 @@ export default class FirstApp {
 }
 ```
 
-The application constructor receives a special Dash of type: `AppDash`. It is a normal dash with additional API.
+The application constructor receives a special Dash of type: `AppDash`. It is a dash with additional API.
 
-Look at the constructor. In the first lines, we listen to the `log` event. It is important to do that. An error detected in Bkb won't print anything. It'll just emit a log event.
+Look at the constructor. In the first lines, we listen to the `log` event. It is important to do that because an error detected in Bkb will not be printed elsewhere. Bkb just emits a log event.
 
 After that, the composant `HelloWorld` is created with the Bkb API: `dash.create(HelloWorld)`. Its member `el` is appended to an element `<section>`.
 
