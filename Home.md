@@ -1,4 +1,4 @@
-Here is the _bkb_ documentation:
+Here is the _Bkb_ documentation:
 
 * [[Getting Started with Bkb]]
 * [[The bkb API]]
