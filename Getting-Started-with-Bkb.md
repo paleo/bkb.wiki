@@ -15,7 +15,7 @@ npm install -D node-sass sass-loader css-loader mini-css-extract-plugin
 
 # Our first component `HelloWorld`
 
-With Bkb, a _component_ is a part of the application: it can be anything: a form, a service, the model, are all components. We suggest to make a directory for each component.
+With Bkb, a _component_ is a part of the application. It can be anything: a form, a service, the model, are all components. We suggest to make a directory for each component.
 
 So, create the directory `src/HelloWorld/`. Then, create the following file:
 
@@ -36,7 +36,7 @@ export default class HelloWorld {
 }
 ```
 
-A component is a POJO. You are free to add it the members you want. The only special thing is, it has to be instanciated by the Bkb API. And Bkb passes a `dash` object as the first constructor parameter. The dash will be the only link between Bkb and the framework.
+A component is a POJO. You are free to make the members you want. The only special thing is, it has to be instanciated by the Bkb API. And Bkb passes a `dash` object as the first constructor parameter. The dash will be the only link between Bkb and the framework.
 
 For this very simple component, we don't use the dash. The constructor just creates a static paragraph and exposes it as an `el` member.
 
