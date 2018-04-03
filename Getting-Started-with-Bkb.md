@@ -1,4 +1,4 @@
-This document is the first tutorial on Bkb. We will use Webpack, SASS and TypeScript. I chose Webpack and SASS because these tools are widely used. JavaScript developers will easily remove syntax and TypeScript packages.
+This document is the first tutorial on Bkb. We will use Webpack, SASS and TypeScript. I chose Webpack and SASS because these tools are widely used. I propose TypeScript but JavaScript developers will easily remove TypeScript syntax and packages.
 
 However, I did not cover in this document the case of an HTML template engine, because their use is too different from one engine to another.
 
