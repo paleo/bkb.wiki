@@ -1,3 +1,7 @@
+This document is the first tutorial on Bkb. We will use Webpack, SASS and TypeScript. I chose Webpack and SASS because these tools are widely used. JavaScript developers will easily remove syntax and TypeScript packages.
+
+However, I did not cover in this document the case of an HTML template engine, because their use is too different from one engine to another.
+
 # Install
 
 In a new directory:
@@ -7,10 +11,10 @@ In a new directory:
 npm init
 # Install Bkb and Webpack
 npm install -D bkb webpack webpack-cli
-# Install TypeScript with Webpack
-npm install -D typescript ts-loader @types/webpack
 # Install SASS with Webpack
 npm install -D node-sass sass-loader css-loader mini-css-extract-plugin
+# Install TypeScript with Webpack
+npm install -D typescript ts-loader @types/webpack
 ```
 
 # Our first component `HelloWorld`
