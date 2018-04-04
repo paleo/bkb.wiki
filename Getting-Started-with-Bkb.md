@@ -40,7 +40,7 @@ export default class HelloWorld {
 }
 ```
 
-A component is a POJO. You are free to make the members you want. The only special thing is, it has to be instanciated by the Bkb API. And Bkb passes a `dash` object as the constructor's first parameter. The dash will be the only link between Bkb and the framework.
+A component is almost a POJO. You are free to make the members you want. The only special thing is, it has to be instanciated by the Bkb API. And Bkb passes a `dash` object as the constructor's first parameter. The dash will be the only link between Bkb and the framework.
 
 For this very simple component, we don't use the dash. The constructor just creates a static paragraph and exposes it as an `el` member.
 
