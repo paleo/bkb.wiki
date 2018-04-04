@@ -40,7 +40,7 @@ export default class HelloWorld {
 }
 ```
 
-A component is almost a POJO. You are free to make the members you want. The only special thing is, it has to be instanciated by the Bkb API. And Bkb passes a `dash` object as the constructor's first parameter. The dash will be the only link between Bkb and the framework.
+A component is almost a POJO. You are free to make the members you want. The only special thing is, it has to be instanciated by the Bkb API. And Bkb passes a `dash` object as the constructor's first parameter. The dash will be the link between your component and the framework.
 
 For this very simple component, we don't use the dash. The constructor just creates a static paragraph and exposes it as an `el` member.
 
@@ -50,7 +50,7 @@ Notice also the `require("./HelloWorld.scss")` at the first line. We use the Web
 // src/HelloWorld/HelloWorld.scss
 .HelloWorld {
   color: green;
-  font-size: 1.5rem
+  font-size: 1.5rem;
 }
 ```
 
@@ -64,7 +64,7 @@ Put the following file:
 // src/FirstApp/index.ts
 require("./FirstApp.scss")
 import { AppDash, LogEvent } from "bkb"
-import HelloWorld from "../HelloWorld";
+import HelloWorld from "../HelloWorld"
 
 export default class FirstApp {
   readonly el: HTMLElement
@@ -94,7 +94,7 @@ The SCSS file of our application component:
 ```scss
 // src/FirstApp/FirstApp.scss
 body {
-  background-color: #EEE
+  background-color: #EEE;
 }
 
 .FirstApp {
