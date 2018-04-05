@@ -70,7 +70,7 @@ export default class FirstApp {
   readonly el: HTMLElement
 
   constructor(private dash: AppDash<FirstApp>) {
-    dash.unmanagedListeners.on<LogEvent>("log", ev => {
+    dash.listenTo<LogEvent>("log", ev => {
       console.log(`[${ev.level}]`, ...ev.messages)
     })
 
