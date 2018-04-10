@@ -85,9 +85,9 @@ export default class FirstApp {
 
 The application constructor receives a special Dash of type: `AppDash`. It is a dash with additional API.
 
-Look at the constructor. In the first lines, we listen to the `log` event. It is important to do that because an error detected in Bkb will not be printed elsewhere. Bkb just emits a log event.
+Look at the constructor. In the first lines, we listen to the `log` event. It is important to do that because an error detected in Bkb will not be printed elsewhere. Bkb just emits a log event on the root component.
 
-After that, the composant `HelloWorld` is created with the Bkb API: `dash.create(HelloWorld)`. Its member `el` is appended to an element `<section>`.
+After that, the component `HelloWorld` is created with the Bkb API: `dash.create(HelloWorld)`. Its member `el` is appended to an element `<section>`.
 
 The SCSS file of our application component:
 
