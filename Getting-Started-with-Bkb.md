@@ -219,8 +219,7 @@ module.exports = {
 It is ready. Build it:
 
 ```bash
-webpack
-# Or: ./node_modules/.bin/webpack
+./node_modules/.bin/webpack
 ```
 
 Then, you can directly open the file `first-app.html` (as a local file) in your browser.
